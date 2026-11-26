@@ -6,6 +6,6 @@ namespace MyTeamCityProject
     {
         static void Main(string[] args)
         {
-Console.WriteLine("Hello, TeamCity! Automated build test.");        }
+Console.WriteLine("Hello, TeamCitнннннннннннннy! Automated build test.");        }
     }
 }
